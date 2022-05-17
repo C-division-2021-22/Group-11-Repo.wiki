@@ -7,5 +7,4 @@
 |2|Venkatesh.M.Palankar|ECE|Sports,Editor|Mudhol|![WhatsApp Image 2022-05-15 at 10 50 20 PM](https://user-images.githubusercontent.com/105494064/168860066-d1f2f27b-d85f-40c6-b8c9-b24c266e4015.jpeg)|
 |3|Abdulkabeer Warimani|CSE|Cycling and Reading|Belagavi|
 ![IMG-20201119-WA0037](https://user-images.githubusercontent.com/105493071/168877041-a637b955-f308-4fa8-9e09-9ec894adaee1.jpg)|
-
 |4|Supriya A Chadichal|CSE|Travelling|Bailhongal|<img src="https://user-images.githubusercontent.com/105493022/168857155-006fb38e-0794-4283-88e9-4f448418feac.jpeg" width="400">|
