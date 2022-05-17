@@ -4,7 +4,6 @@
 |SR.NO|NAME|BRANCH|HOBBY|ADDRESS|PHOTO|
 |-----|----|------|-----|-------|-----|
 |1|Anusha.C.Yankanchi|EEE|Sports,Painting,Singing|Bagalkot|![WhatsApp Image 2022-05-17 at 9 05 48 PM](https://user-images.githubusercontent.com/105492988/168851865-f11b4dcd-3165-4479-a3d0-cfe839a3e7d3.jpeg)|
-
 |2|Venkatesh.M.Palankar|ECE|Sports|Mudhol|
 |3|Abdulkabeer Warimani|CSE|Cycling and Reading|Belagavi|
-|4|Supriya A Chadichal|CSE|Travelling|Bailhongal|
+|4|Supriya A Chadichal|CSE|Travelling|Bailhongal|<img src="https://user-images.githubusercontent.com/105493022/168857155-006fb38e-0794-4283-88e9-4f448418feac.jpeg" width="170">|
