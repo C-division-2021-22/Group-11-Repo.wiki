@@ -4,3 +4,4 @@
 |-----|----|------|-----|-------|-----|
 |1|Anusha.C.Yankanchi|EEE|Sports,Drawing|Bagalkot|
 |2|Venkatesh.M.Palankar|ECE|Sports|Mudhol|
+|3|Abdulkabeer Warimani|CSE|Cycling,Reading|Belagavi|
