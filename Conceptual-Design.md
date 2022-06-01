@@ -2,9 +2,9 @@
 
 |SL.No|Functions from user perspective|Functions from Designer perspective|
 |-----|-------------------------------|-----------------------------------|
-|1|Collection|Dustb particles|
+|1|Collection|Dust particles|
 |||Iron filings from corner|
-|2|Source|Power supplu(AC or DC)|
+|2|Source|Power supply(AC or DC)|
 |3|Storage|Container|
 |||Container bags|
 |4|Sensor|Sensing metal and non-metal particles|
