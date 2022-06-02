@@ -1,4 +1,4 @@
-##2.Conceptual Design
+# 2.1 Conceptual Design
 
 |SL.No|Functions from user perspective|Functions from Designer perspective|
 |-----|-------------------------------|-----------------------------------|
@@ -16,4 +16,8 @@
 |||Indicate material(Ferrous and Non-ferrous)|
 |||Indicate overloading|
 |||Indicate unwanted particles which damages machine|
+
+
+# 2.2 Function Tree
+![Screenshot 4](https://user-images.githubusercontent.com/105493022/171645054-4d6bf869-9f69-408d-b3d8-998b6a4713cb.png)
 
