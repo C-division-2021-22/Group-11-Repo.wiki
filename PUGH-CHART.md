@@ -3,25 +3,25 @@
 
 |Objectives|Weights|
 |----------|-------|
-|Safety|
-|Easy to use|
-|Portability|
-|Use of standard parts|
-|cost|
+|Safety|8|
+|Easy to use|7|
+|Portability|9|
+|Use of standard parts|9|
+|cost|8|
 
 
 
 # Task 2: Write Pugh chart for the 4 alternative designs  shown in figures
 
 
-|Design objectives|Weights|Anusha|Venkatesh|Supriya|Abdulkabeer|
+|Design objectives|Weightage|Robotic Arm with Magnetic Gripper|Venkatesh|Supriya|Abdulkabeer|
 |-----------------|-------|------|---------|-------|-----------|
-|Cost|3|
-|Aesthetics|5|
-|Portability|6|
-|Easy of use|2|
-|Maintainence|7|
-|Use of standard parts|3|
-|Score(+)|-|
-|score(-)|-|
-|Total score|-|
+|Cost|
+|Aesthetics|
+|Portability|
+|Easy of use|
+|Maintainence|
+|Use of standard parts|
+|Score(+)|
+|score(-)|
+|Total score|
