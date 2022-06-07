@@ -1,4 +1,4 @@
-#4.1 Pugh chart
+# 4.1 Pugh chart
 
 |Design objectives|Weights|Anusha|Venkatesh|Supriya|Abdulkabeer|
 |-----------------|-------|------|---------|-------|-----------|
