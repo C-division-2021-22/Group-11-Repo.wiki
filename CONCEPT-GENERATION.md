@@ -1,2 +1,5 @@
 ## Design 1. Anusha C Yankanchi
 ![image](https://user-images.githubusercontent.com/105492988/172429435-e7b03f9a-34ee-43a0-94f5-118e2e6ba53f.png)
+## Design 2.Supriya A Chadichal
+![WhatsApp Image 2022-06-07 at 11 26 44 PM](https://user-images.githubusercontent.com/105493022/172451091-9366be48-c011-406d-89a7-7a05a7973e40.jpeg)
+
