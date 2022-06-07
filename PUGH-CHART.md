@@ -14,14 +14,13 @@
 # Task 2: Write Pugh chart for the 4 alternative designs  shown in figures
 
 
-|Design objectives|Weightage|Robotic Arm with Magnetic Gripper|Venkatesh|Supriya|Abdulkabeer|
+|Design objectives|Weightage|Robotic Arm with Magnetic Gripper|Venkatesh|Iron filings collector|Abdulkabeer|
 |-----------------|-------|------|---------|-------|-----------|
-|Cost|
-|Aesthetics|
-|Portability|
-|Easy of use|
-|Maintainence|
-|Use of standard parts|
+|Cost|7||datum|+|
+|Aesthetics|8||datum|+|
+|Portability|9||datum|-|
+|Easy of use|8||datum|0|
+|Use of standard parts|9||datum|-|
 |Score(+)|
 |score(-)|
 |Total score|
