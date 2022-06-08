@@ -16,7 +16,6 @@
 
 |Design objectives|Weightage|Robotic Arm with Magnetic Gripper|Magnetic cycle|Iron filings collector|Abdulkabeer|
 |-----------------|-------|------|---------|-------|-----------|
-
 |Cost|7|+|datum|+|
 |Aesthetics|8|+|datum|+|
 |Portability|9|+|datum|-|
