@@ -3,11 +3,12 @@
 
 |Objectives|Weights|
 |----------|-------|
+|Asthetics|8|
 |Safety|8|
-|Easy to use|7|
+|Easy to use|8|
 |Portability|9|
 |Use of standard parts|9|
-|cost|8|
+|Cost|8|
 
 
 
@@ -21,6 +22,7 @@
 |Portability|9|+|datum|-|
 |Easy of use|8|+|datum|0|
 |Use of standard parts|9|+|datum|-|
-|Score(+)||41|0|15|
-|score(-)||0|0|18|
-|Total score||41|0|-3|
+|Safety|8|+|datum|+|
+|Score(+)||49|0|23|
+|score(-)||0|0|-18|
+|Total score||49|0|5|
