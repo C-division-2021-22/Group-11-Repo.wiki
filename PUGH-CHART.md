@@ -14,8 +14,8 @@
 # Task 2: Write Pugh chart for the 4 alternative designs  shown in figures
 
 
-|Design objectives|Weightage|Robotic Arm with Magnetic Gripper|Magnetic cycle|Iron filings collector|Abdulkabeer|
-|-----------------|-------|------|---------|-------|-----------|
+|Design objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+|-----------------|---------|--------|--------|--------|--------|
 |Cost|7|+|datum|+|
 |Aesthetics|8|+|datum|+|
 |Portability|9|+|datum|-|
