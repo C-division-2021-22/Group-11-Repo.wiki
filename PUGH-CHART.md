@@ -17,12 +17,12 @@
 
 |Design objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |-----------------|---------|--------|--------|--------|--------|
-|Cost|7|+|datum|+|-|
-|Aesthetics|8|+|datum|+|+|
-|Portability|9|+|datum|-|+|
-|Easy of use|8|+|datum|0|+|
-|Use of standard parts|9|+|datum|-|+|
-|Safety|8|+|datum|+|+|
+|Cost|2|+|datum|+|-|
+|Aesthetics|4|+|datum|+|+|
+|Portability|5|+|datum|-|+|
+|Easy of use|5|+|datum|0|+|
+|Maintainance|5|+|datum|-|+|
+|Safety|9|+|datum|+|+|
 |Score(+)||49|0|23|42|
 |score(-)||0|0|-18|7|
 |Total score||49|0|5|35|
